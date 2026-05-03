@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# MQL5 build artifacts
+*.ex5
+*.ex4
+
+# MetaEditor scratch
+*.log
+*.tmp
